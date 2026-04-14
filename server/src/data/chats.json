@@ -1,0 +1,122 @@
+[
+  {
+    "id": "fc95b4c8-caad-4156-b486-d82946e81a70",
+    "users": [
+      1768514957060,
+      1768514957061
+    ],
+    "bookId": "5fce1139-edea-4a16-a5c8-544f9894a9b7",
+    "messages": [
+      {
+        "senderId": 1768514957061,
+        "text": "dsadasd",
+        "timestamp": "2026-01-19T00:37:08.405Z"
+      },
+      {
+        "senderId": 1768514957060,
+        "text": "asfsadsad",
+        "timestamp": "2026-01-19T00:37:31.771Z"
+      },
+      {
+        "senderId": 1768514957060,
+        "text": "asdasd",
+        "timestamp": "2026-01-19T00:37:33.099Z"
+      },
+      {
+        "senderId": 1768514957060,
+        "text": "sad",
+        "timestamp": "2026-01-19T00:37:33.576Z"
+      },
+      {
+        "senderId": 1768514957060,
+        "text": "safs",
+        "timestamp": "2026-01-19T00:37:34.260Z"
+      },
+      {
+        "senderId": 1768514957060,
+        "text": "dfsa",
+        "timestamp": "2026-01-19T00:37:34.820Z"
+      },
+      {
+        "senderId": 1768514957060,
+        "text": "a",
+        "timestamp": "2026-01-19T00:37:34.865Z"
+      },
+      {
+        "senderId": 1768514957060,
+        "text": "d",
+        "timestamp": "2026-01-19T00:37:35.404Z"
+      },
+      {
+        "senderId": 1768514957060,
+        "text": "qweqweqwewqeqweqw",
+        "timestamp": "2026-01-19T00:38:53.304Z"
+      },
+      {
+        "senderId": 1768514957060,
+        "text": "qweqweqwe",
+        "timestamp": "2026-01-19T00:38:54.975Z"
+      },
+      {
+        "senderId": 1768514957060,
+        "text": "q",
+        "timestamp": "2026-01-19T00:38:56.012Z"
+      },
+      {
+        "senderId": 1768514957060,
+        "text": "q",
+        "timestamp": "2026-01-19T00:39:01.102Z"
+      },
+      {
+        "senderId": 1768514957060,
+        "text": "q",
+        "timestamp": "2026-01-19T00:39:03.268Z"
+      }
+    ],
+    "confirmation": {
+      "status": "confirmed",
+      "confirmedBy": [
+        1768514957061,
+        1768514957060
+      ]
+    },
+    "createdAt": "2026-01-19T00:32:57.213Z"
+  },
+  {
+    "id": "5eaceb16-61d9-4516-8e54-b3e71df67316",
+    "users": [
+      1768514957061,
+      1768514957060
+    ],
+    "bookId": "2f8768f5-598f-4843-9f0e-c07364537534",
+    "messages": [],
+    "createdAt": "2026-01-19T00:39:55.973Z",
+    "confirmation": {
+      "status": "pending",
+      "confirmedBy": [
+        1768514957060
+      ]
+    }
+  },
+  {
+    "id": "3b9a282c-8bac-47f2-a4eb-ec846722aaa6",
+    "users": [
+      1768514957060,
+      1768514957061
+    ],
+    "bookId": "bac8a2c0-5022-41c6-bd1b-8f60cf66d69f",
+    "messages": [
+      {
+        "senderId": 1768514957060,
+        "text": "hi",
+        "timestamp": "2026-01-19T01:09:37.264Z"
+      },
+      {
+        "senderId": 1768514957061,
+        "text": "hi",
+        "timestamp": "2026-01-19T01:09:46.686Z"
+      }
+    ],
+    "createdAt": "2026-01-19T01:09:19.444Z"
+  }
+]

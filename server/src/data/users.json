@@ -1,0 +1,145 @@
+[
+  {
+    "id": 1,
+    "email": "test@gmail.com",
+    "password": "1234",
+    "name": "Test User",
+    "coins": 50
+  },
+  {
+    "id": 2,
+    "email": "ilo@gmail.com",
+    "password": "pass123",
+    "name": "Ilo",
+    "coins": 120
+  },
+  {
+    "id": 3,
+    "email": "ilo@gmail.com",
+    "password": "pass123",
+    "name": "Ilo",
+    "coins": 120
+  },
+  {
+    "id": 1768049333902,
+    "username": "ilooo",
+    "email": "iliko5.iliko5@gmail.com",
+    "password": "$2b$10$NhHzoo7qDXF5TpI0ESU0G.bnPLhohi0xXOSCoIh6VbFECjeVtgLMi",
+    "role": "user",
+    "joined": "2026-01-10T12:48:53.902Z"
+  },
+  {
+    "id": 1768049803053,
+    "username": "nonono",
+    "email": "no@gmail.com",
+    "password": "$2b$10$0ZCvvWxRuCsd3vNgsVc8uOadZVM6AsZ1N0B7NF8v1s6gtY61qmj1.",
+    "role": "user",
+    "joined": "2026-01-10T12:56:43.053Z"
+  },
+  {
+    "id": 1768514957052,
+    "username": "illlo",
+    "email": "i.gmail.com",
+    "password": "$2b$10$0KTAz29/uEEVq1C34X6ZtOUksqnUOIh19DyOJdQlGu5ltmaiT6up6",
+    "role": "user",
+    "coins": 100,
+    "joined": "2026-01-15T22:09:17.052Z"
+  },
+  {
+    "id": 1768514957053,
+    "username": "aa",
+    "email": "aa@gmail.com",
+    "password": "$2b$10$FHvQgDBljBM6LpocIi3AbeptAYHnFmqbuEeumsClPOXN5qRpFBZnq",
+    "role": "user",
+    "coins": 100,
+    "joined": "2026-01-16T02:24:55.352Z"
+  },
+  {
+    "id": 1768514957054,
+    "username": "a",
+    "email": "a@gmail.com",
+    "password": "$2b$10$3TBHFZHs9lQJt6IECKTfGuDQC8rx6lBlMDiQYLODEMMkF2K6ifVoW",
+    "role": "user",
+    "coins": 879799,
+    "joined": "2026-01-16T02:25:53.455Z"
+  },
+  {
+    "id": 1768514957055,
+    "username": "b",
+    "email": "b@gmail.com",
+    "password": "$2b$10$Fo7BhBAzvD.l6zyLctZ1gu1lfLs018gFIJg/aKzauWEvUQ4.rtex6",
+    "role": "user",
+    "coins": 100,
+    "joined": "2026-01-16T15:37:48.990Z",
+    "uploadedBooks": [
+      "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce"
+    ]
+  },
+  {
+    "id": 1768514957056,
+    "username": "alooo",
+    "email": "alooo@gmail.com",
+    "password": "$2b$10$V3BKLEuoEgBoXv24zRkWa.t6bYBscjbpzsd0jbEF3SAAsNVopslgO",
+    "role": "user",
+    "coins": 100,
+    "joined": "2026-01-17T11:40:57.268Z"
+  },
+  {
+    "id": 1768514957057,
+    "username": "faaa",
+    "email": "faaa@gmail.com",
+    "password": "$2b$10$g4rd5Qq3wOzGpvBP8lAFK.FuFj2I3mmzSA7AjY6.hbHnQ71OOCw.S",
+    "role": "user",
+    "coins": 100,
+    "joined": "2026-01-17T11:41:14.908Z"
+  },
+  {
+    "id": 1768514957058,
+    "username": "iiiiii",
+    "email": "iiiiii@gmail.com",
+    "password": "$2b$10$KE7MIS2f94k2skL51PgHo.S5/qABktM.PWPIdsJPFFmr8wRi/8Pqu",
+    "role": "user",
+    "coins": 100,
+    "joined": "2026-01-17T14:21:27.612Z"
+  },
+  {
+    "id": 1768514957059,
+    "username": "i",
+    "email": "i@gmail.com",
+    "password": "$2b$10$tA7MAA1Gg2icFcLXv5yB9.8lcxDPm6pc86lX7bYvyCddEXwsIqCi6",
+    "role": "user",
+    "coins": 100,
+    "joined": "2026-01-17T14:23:20.692Z"
+  },
+  {
+    "id": 1768514957060,
+    "username": "iliko",
+    "email": "iliko@gmail.com",
+    "password": "$2b$10$GqdGThNCVXNlT8eZim/c/Oits/raThT5Tx1iDQlcJQYSljQt2fy5O",
+    "role": "user",
+    "coins": 50,
+    "joined": "2026-01-17T14:50:12.300Z",
+    "uploadedBooks": [
+      "7283624c-8733-4b65-b047-f4007117532d",
+      "6e6850ee-02b2-41d9-b34b-aedcf25576e7",
+      "44d55e0b-663d-4fe2-8182-c5c38dea6460",
+      "126a0f46-bd58-4cd0-9ddd-d9dc7bc80b31",
+      "dcd085f6-c97e-4fcd-8f39-f285a93a103b",
+      "2f8768f5-598f-4843-9f0e-c07364537534"
+    ]
+  },
+  {
+    "id": 1768514957061,
+    "username": "ilikoa",
+    "email": "ilikoa@gmail.com",
+    "password": "$2b$10$1LYijjIrND.Riq.23Kn7JOOxU2iBFJOKSYKXAV.Or9YkaMWiZecSG",
+    "role": "user",
+    "coins": 98,
+    "joined": "2026-01-18T23:36:51.877Z",
+    "blockedCoins": 2,
+    "uploadedBooks": [
+      "5fce1139-edea-4a16-a5c8-544f9894a9b7",
+      "bac8a2c0-5022-41c6-bd1b-8f60cf66d69f"
+    ]
+  }
+]
